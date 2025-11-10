@@ -1,5 +1,7 @@
 # Hi there, I'm Prashanth 👋
 
+**Presales Consultant building hands-on DevOps expertise | Monitoring • Cloud • IaC**
+
 ## About Me
 
 I'm a **Presales Consultant** transitioning into **DevOps and Cloud Infrastructure**, with a focus on **monitoring, observability, and site reliability engineering**.
@@ -20,7 +22,7 @@ Currently building technical depth in:
 
 - Deploying complete monitoring stacks from scratch
 - Learning cloud infrastructure and automation
-- Contributing to open-source observability tools (soon!)
+- Exploring open-source observability projects
 
 ## My Background
 
@@ -33,9 +35,8 @@ Now I'm building the hands-on technical skills to architect and implement these 
 
 ## Let's Connect
 
-- 💼 https://www.linkedin.com/in/prashanth-ravichandran
-- 📧 Prashanth.ravijr272@gmail.com
-
+- 💼 [LinkedIn]((https://www.linkedin.com/in/prashanth-ravichandran))
+- 📝 Blog: Coming soon!
 ---
 
 *"Building in public, learning by doing, and documenting the journey from presales to platform engineering."*
